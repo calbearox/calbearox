@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Check out code using git
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
       # Install Node 12
       - uses: actions/setup-node@v1
         with:
